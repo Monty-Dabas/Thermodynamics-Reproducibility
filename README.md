@@ -3,6 +3,14 @@
 <!-- latest-research-navigation:start -->
 **[29 December — retained signed thermodynamic response](results/RETAINED_RESPONSE_AUDIT.md).** Exact re-analysis of archived ThermoML and CeNSE Raman fits using bounded signed response: all four graphene return gaps exclude zero in the declared five-error-width box, but only two signed areas exclude zero. The independent Pluecker test remains zero-compatible. [Exact replay](results/RETAINED_RESPONSE_AUDIT.json). Conditional retrospective audit, not new measurements or a reversible curvature claim.
 
+<!-- application-interpretation:start -->
+**One unified theory; this repository is a specialized application.** This repository specializes the Recognition Kernel Framework in thermodynamic response and experimental reproducibility. For the major branches of the mathematical theory, foundational definitions, theorems and their proofs, start with [Publications](https://github.com/Parveen117/Publications/blob/main/README.md) and the [Recognition Kernel Framework](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/main/README.md). The application is a bridge to a particular problem, not a separate foundational theory.
+
+**Mathematical interpretation.** In the framework's proposed ontology, relations and change are primary descriptions: zero acts as a cut (a distinction), and the observer's recognition map determines which distinctions are visible. A complementary residue can preserve information omitted by that map. Returning to the same measured coordinate need not erase the intervening response. Signed complementary channels distinguish a return gap from integrated path orientation; folding an area to its magnitude can lose precisely the distinction of interest.
+
+**Logical causality and evidence.** Logical causality means that an admissible recognition or proof transition depends on its required prior distinctions and evidence; this need not assume a physical clock. The [retained-response audit](results/RETAINED_RESPONSE_AUDIT.md) uses bounded uncertainty on archived fits to ask which distinctions remain recognizable. The logical order of the measurements and the physical mechanism are different questions: the audit does not establish a new thermodynamic law or reversible curvature. Exact proofs and executable certificates establish the stated mathematical or computational claims; empirical validation is a separate gate.
+<!-- application-interpretation:end -->
+
 
 **Company vision — Celextrix Private Limited:** [A coherence-based civilization](https://github.com/Parveen117/Parveen117/blob/main/VISION.md). This vision grows from the framework's existing mathematical results, documented physics models, executable trust certificates and applications. [Working foundations, reproduction and the path to engineering](https://github.com/Parveen117/Parveen117/blob/main/VISION.md#working-foundations-today) · Explore the evidence and technology outlook.
 
