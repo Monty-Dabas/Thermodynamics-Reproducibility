@@ -1,6 +1,8 @@
 # Thermodynamics Reproducibility
 
 <!-- latest-research-navigation:start -->
+**[29 December — retained signed thermodynamic response](results/RETAINED_RESPONSE_AUDIT.md).** Exact re-analysis of archived ThermoML and CeNSE Raman fits using bounded signed response: all four graphene return gaps exclude zero in the declared five-error-width box, but only two signed areas exclude zero. The independent Pluecker test remains zero-compatible. [Exact replay](results/RETAINED_RESPONSE_AUDIT.json). Conditional retrospective audit, not new measurements or a reversible curvature claim.
+
 
 **Company vision — Celextrix Private Limited:** [A coherence-based civilization](https://github.com/Parveen117/Parveen117/blob/main/VISION.md). This vision grows from the framework's existing mathematical results, documented physics models, executable trust certificates and applications. [Working foundations, reproduction and the path to engineering](https://github.com/Parveen117/Parveen117/blob/main/VISION.md#working-foundations-today) · Explore the evidence and technology outlook.
 
