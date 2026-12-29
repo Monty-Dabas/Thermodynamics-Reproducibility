@@ -1,0 +1,16 @@
+name: Retained signed response audit
+on: [pull_request, push, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -B -m unittest discover -s tests -p test_retained_response_audit.py -v
+      - run: |
+          python -B scripts/run_retained_response_audit.py > /tmp/retained-response.json
+          diff -u results/RETAINED_RESPONSE_AUDIT.json /tmp/retained-response.json
