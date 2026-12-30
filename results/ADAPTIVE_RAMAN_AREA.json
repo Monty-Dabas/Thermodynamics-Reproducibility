@@ -1,0 +1,167 @@
+{
+  "assumption": "ideal exact paired difference remeasurement equals archived center; advisory, not acquired evidence",
+  "rows": [
+    {
+      "band": "G",
+      "center": "297619092386641/400000000000",
+      "k": 1,
+      "original_radius": "247752883025230373/4000000000000000",
+      "plan": {
+        "range": [
+          "2728438040841179627/4000000000000000",
+          "3223943806891640373/4000000000000000"
+        ],
+        "remaining_radius": "247752883025230373/4000000000000000",
+        "selected": [],
+        "selected_temperatures_K": []
+      },
+      "reference_minimum": 0,
+      "spot": 1
+    },
+    {
+      "band": "G",
+      "center": "297619092386641/400000000000",
+      "k": 5,
+      "original_radius": "247752883025230373/800000000000000",
+      "plan": {
+        "range": [
+          "347485301748051627/800000000000000",
+          "842991067798512373/800000000000000"
+        ],
+        "remaining_radius": "247752883025230373/800000000000000",
+        "selected": [],
+        "selected_temperatures_K": []
+      },
+      "reference_minimum": 0,
+      "spot": 1
+    },
+    {
+      "band": "2D",
+      "center": "235287913681879/400000000000",
+      "k": 1,
+      "original_radius": "63155890285327941/800000000000000",
+      "plan": {
+        "range": [
+          "407419937078430059/800000000000000",
+          "533731717649085941/800000000000000"
+        ],
+        "remaining_radius": "63155890285327941/800000000000000",
+        "selected": [],
+        "selected_temperatures_K": []
+      },
+      "reference_minimum": 0,
+      "spot": 1
+    },
+    {
+      "band": "2D",
+      "center": "235287913681879/400000000000",
+      "k": 5,
+      "original_radius": "63155890285327941/160000000000000",
+      "plan": {
+        "range": [
+          "30959275187423659/160000000000000",
+          "157271055758079541/160000000000000"
+        ],
+        "remaining_radius": "63155890285327941/160000000000000",
+        "selected": [],
+        "selected_temperatures_K": []
+      },
+      "reference_minimum": 0,
+      "spot": 1
+    },
+    {
+      "band": "G",
+      "center": "78324975358613/400000000000",
+      "k": 1,
+      "original_radius": "168234213814842953/2000000000000000",
+      "plan": {
+        "range": [
+          "223390662978222047/2000000000000000",
+          "559859090607907953/2000000000000000"
+        ],
+        "remaining_radius": "168234213814842953/2000000000000000",
+        "selected": [],
+        "selected_temperatures_K": []
+      },
+      "reference_minimum": 0,
+      "spot": 2
+    },
+    {
+      "band": "G",
+      "center": "78324975358613/400000000000",
+      "k": 5,
+      "original_radius": "168234213814842953/400000000000000",
+      "plan": {
+        "range": [
+          "6196839809625251/200000000000000",
+          "72128135548987749/200000000000000"
+        ],
+        "remaining_radius": "32965647869681249/200000000000000",
+        "selected": [
+          3,
+          4
+        ],
+        "selected_temperatures_K": [
+          450,
+          500
+        ]
+      },
+      "reference_minimum": 2,
+      "spot": 2
+    },
+    {
+      "band": "2D",
+      "center": "3141302020117/80000000000",
+      "k": 1,
+      "original_radius": "124468509107486319/1000000000000000",
+      "plan": {
+        "range": [
+          "7795690863662319/400000000000000",
+          "23617329337507681/400000000000000"
+        ],
+        "remaining_radius": "7910819236922681/400000000000000",
+        "selected": [
+          3,
+          4,
+          2
+        ],
+        "selected_temperatures_K": [
+          450,
+          500,
+          400
+        ]
+      },
+      "reference_minimum": 3,
+      "spot": 2
+    },
+    {
+      "band": "2D",
+      "center": "3141302020117/80000000000",
+      "k": 5,
+      "original_radius": "124468509107486319/200000000000000",
+      "plan": {
+        "range": [
+          "254334561733103/16000000000000",
+          "1002186246313697/16000000000000"
+        ],
+        "remaining_radius": "373925842290297/16000000000000",
+        "selected": [
+          3,
+          4,
+          2,
+          1
+        ],
+        "selected_temperatures_K": [
+          450,
+          500,
+          400,
+          350
+        ]
+      },
+      "reference_minimum": 4,
+      "spot": 2
+    }
+  ],
+  "schema": "raman-adaptive-area/1",
+  "source_sha256": "278adbe87a3a1c736ac44349146191c17ab5b514370111c55ecfc4ece7b7ed4b"
+}
