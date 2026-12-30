@@ -1,6 +1,8 @@
 # Thermodynamics Reproducibility
 
 <!-- latest-research-navigation:start -->
+**[30 December — adaptive Raman signed-area recognition](results/ADAPTIVE_RAMAN_AREA.md).** Exact minimum equal-cost paired follow-up on the frozen 300–500 K grid, conditional on ideal center-preserving replacements: two unresolved five-error-width loops need 2 and 4 of five temperatures. Exhaustive conventional subset baseline ties all eight archive cases. No new measurement or claim of real measurement savings. [Certificate](results/ADAPTIVE_RAMAN_AREA.json).
+
 **[29 December — retained signed thermodynamic response](results/RETAINED_RESPONSE_AUDIT.md).** Exact re-analysis of archived ThermoML and CeNSE Raman fits using bounded signed response: all four graphene return gaps exclude zero in the declared five-error-width box, but only two signed areas exclude zero. The independent Pluecker test remains zero-compatible. [Exact replay](results/RETAINED_RESPONSE_AUDIT.json). Conditional retrospective audit, not new measurements or a reversible curvature claim.
 
 <!-- application-interpretation:start -->

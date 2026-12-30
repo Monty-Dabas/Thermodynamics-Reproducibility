@@ -1,0 +1,25 @@
+name: Adaptive Raman area
+on:
+  pull_request:
+    paths:
+      - 'scripts/replay_adaptive_raman.py'
+      - 'scripts/run_retained_response_audit.py'
+      - 'results/ADAPTIVE_RAMAN_AREA*'
+      - 'results/T02_RAMAN_HYSTERESIS.json'
+      - '.github/workflows/adaptive-raman-area.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -B scripts/replay_adaptive_raman.py --self-test
+      - run: python -OB scripts/replay_adaptive_raman.py --self-test
+      - run: |
+          python -B scripts/replay_adaptive_raman.py > /tmp/adaptive-raman.json
+          diff -u results/ADAPTIVE_RAMAN_AREA.json /tmp/adaptive-raman.json
