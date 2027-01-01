@@ -1,0 +1,349 @@
+{
+  "claim_boundary": "Fit-level readout only. Not a raw spectral refit, new measurement, physical mechanism, or proof of reversible curvature.",
+  "mode": "archived_fit_replay",
+  "rows": [
+    {
+      "area_status": "SIGNED_AREA_EXCLUDES_ZERO",
+      "band": "G",
+      "folded_grid_area": "297619092386641/400000000000",
+      "folded_grid_area_range": [
+        "2728438040841179627/4000000000000000",
+        "3223943806891640373/4000000000000000"
+      ],
+      "k": "1",
+      "legacy_exact_match": true,
+      "physical_reversibility": "NOT_ESTABLISHED_BY_THIS_READOUT",
+      "record_id": "archive-spot1-G",
+      "return_gap": "49532097425381/10000000000000",
+      "return_gap_range": [
+        "60246146803585317/12500000000000000",
+        "63584096759867183/12500000000000000"
+      ],
+      "return_status": "NONCLOSURE_WITHIN_BOX",
+      "signed_area": "297619092386641/400000000000",
+      "signed_area_range": [
+        "2728438040841179627/4000000000000000",
+        "3223943806891640373/4000000000000000"
+      ],
+      "spot": 1,
+      "temperatures_K": [
+        "300",
+        "350",
+        "400",
+        "450",
+        "500"
+      ],
+      "turnaround_gap": "2883008861341/2500000000000",
+      "turnaround_gap_range": [
+        "37792810549856497/100000000000000000",
+        "192847898357423503/100000000000000000"
+      ],
+      "units": {
+        "area": "cm^-1*K",
+        "gap": "cm^-1",
+        "temperature": "K"
+      }
+    },
+    {
+      "area_status": "SIGNED_AREA_EXCLUDES_ZERO",
+      "band": "G",
+      "folded_grid_area": "297619092386641/400000000000",
+      "folded_grid_area_range": [
+        "40194877476110713/80000000000000",
+        "842991067798512373/800000000000000"
+      ],
+      "k": "5",
+      "legacy_exact_match": true,
+      "physical_reversibility": "NOT_ESTABLISHED_BY_THIS_READOUT",
+      "record_id": "archive-spot1-G",
+      "return_gap": "49532097425381/10000000000000",
+      "return_gap_range": [
+        "10714049378204317/2500000000000000",
+        "14051999334486183/2500000000000000"
+      ],
+      "return_status": "NONCLOSURE_WITHIN_BOX",
+      "signed_area": "297619092386641/400000000000",
+      "signed_area_range": [
+        "347485301748051627/800000000000000",
+        "842991067798512373/800000000000000"
+      ],
+      "spot": 1,
+      "temperatures_K": [
+        "300",
+        "350",
+        "400",
+        "450",
+        "500"
+      ],
+      "turnaround_gap": "2883008861341/2500000000000",
+      "turnaround_gap_range": [
+        "-54463473013055503/20000000000000000",
+        "100591614794511503/20000000000000000"
+      ],
+      "units": {
+        "area": "cm^-1*K",
+        "gap": "cm^-1",
+        "temperature": "K"
+      }
+    },
+    {
+      "area_status": "SIGNED_AREA_EXCLUDES_ZERO",
+      "band": "2D",
+      "folded_grid_area": "276776855110343/400000000000",
+      "folded_grid_area_range": [
+        "490397819935358059/800000000000000",
+        "616709600506013941/800000000000000"
+      ],
+      "k": "1",
+      "legacy_exact_match": true,
+      "physical_reversibility": "NOT_ESTABLISHED_BY_THIS_READOUT",
+      "record_id": "archive-spot1-2D",
+      "return_gap": "33947463800991/10000000000000",
+      "return_gap_range": [
+        "321212159618736783/100000000000000000",
+        "357737116401083217/100000000000000000"
+      ],
+      "return_status": "NONCLOSURE_WITHIN_BOX",
+      "signed_area": "235287913681879/400000000000",
+      "signed_area_range": [
+        "407419937078430059/800000000000000",
+        "533731717649085941/800000000000000"
+      ],
+      "spot": 1,
+      "temperatures_K": [
+        "300",
+        "350",
+        "400",
+        "450",
+        "500"
+      ],
+      "turnaround_gap": "-323404779273/250000000000",
+      "turnaround_gap_range": [
+        "-5808357663542271/2500000000000000",
+        "-659737921917729/2500000000000000"
+      ],
+      "units": {
+        "area": "cm^-1*K",
+        "gap": "cm^-1",
+        "temperature": "K"
+      }
+    },
+    {
+      "area_status": "SIGNED_AREA_EXCLUDES_ZERO",
+      "band": "2D",
+      "folded_grid_area": "276776855110343/400000000000",
+      "folded_grid_area_range": [
+        "2870372191494353/6400000000000",
+        "173866632329465141/160000000000000"
+      ],
+      "k": "5",
+      "legacy_exact_match": true,
+      "physical_reversibility": "NOT_ESTABLISHED_BY_THIS_READOUT",
+      "record_id": "archive-spot1-2D",
+      "return_gap": "33947463800991/10000000000000",
+      "return_gap_range": [
+        "49632449210808783/20000000000000000",
+        "86157405993155217/20000000000000000"
+      ],
+      "return_status": "NONCLOSURE_WITHIN_BOX",
+      "signed_area": "235287913681879/400000000000",
+      "signed_area_range": [
+        "30959275187423659/160000000000000",
+        "157271055758079541/160000000000000"
+      ],
+      "spot": 1,
+      "temperatures_K": [
+        "300",
+        "350",
+        "400",
+        "450",
+        "500"
+      ],
+      "turnaround_gap": "-323404779273/250000000000",
+      "turnaround_gap_range": [
+        "-3221119429358271/500000000000000",
+        "1927500312266271/500000000000000"
+      ],
+      "units": {
+        "area": "cm^-1*K",
+        "gap": "cm^-1",
+        "temperature": "K"
+      }
+    },
+    {
+      "area_status": "SIGNED_AREA_EXCLUDES_ZERO",
+      "band": "G",
+      "folded_grid_area": "78324975358613/400000000000",
+      "folded_grid_area_range": [
+        "45604881055214291/400000000000000",
+        "559859090607907953/2000000000000000"
+      ],
+      "k": "1",
+      "legacy_exact_match": true,
+      "physical_reversibility": "NOT_ESTABLISHED_BY_THIS_READOUT",
+      "record_id": "archive-spot2-G",
+      "return_gap": "28276992917629/10000000000000",
+      "return_gap_range": [
+        "4208689912940303/1562500000000000",
+        "9255740747637519/3125000000000000"
+      ],
+      "return_status": "NONCLOSURE_WITHIN_BOX",
+      "signed_area": "78324975358613/400000000000",
+      "signed_area_range": [
+        "223390662978222047/2000000000000000",
+        "559859090607907953/2000000000000000"
+      ],
+      "spot": 2,
+      "temperatures_K": [
+        "300",
+        "350",
+        "400",
+        "450",
+        "500"
+      ],
+      "turnaround_gap": "9293456083399/5000000000000",
+      "turnaround_gap_range": [
+        "938345415066169/1000000000000000",
+        "2779037018293431/1000000000000000"
+      ],
+      "units": {
+        "area": "cm^-1*K",
+        "gap": "cm^-1",
+        "temperature": "K"
+      }
+    },
+    {
+      "area_status": "SIGNED_AREA_UNRESOLVED",
+      "band": "G",
+      "folded_grid_area": "78324975358613/400000000000",
+      "folded_grid_area_range": [
+        "337032899118339/6250000000000",
+        "246559189173455953/400000000000000"
+      ],
+      "k": "5",
+      "legacy_exact_match": true,
+      "physical_reversibility": "NOT_ESTABLISHED_BY_THIS_READOUT",
+      "record_id": "archive-spot2-G",
+      "return_gap": "28276992917629/10000000000000",
+      "return_gap_range": [
+        "337032899118339/156250000000000",
+        "2186492518230269/625000000000000"
+      ],
+      "return_status": "NONCLOSURE_WITHIN_BOX",
+      "signed_area": "78324975358613/400000000000",
+      "signed_area_range": [
+        "-89909238456229953/400000000000000",
+        "246559189173455953/400000000000000"
+      ],
+      "spot": 2,
+      "temperatures_K": [
+        "300",
+        "350",
+        "400",
+        "450",
+        "500"
+      ],
+      "turnaround_gap": "9293456083399/5000000000000",
+      "turnaround_gap_range": [
+        "-548607558277671/200000000000000",
+        "1292084044949591/200000000000000"
+      ],
+      "units": {
+        "area": "cm^-1*K",
+        "gap": "cm^-1",
+        "temperature": "K"
+      }
+    },
+    {
+      "area_status": "SIGNED_AREA_UNRESOLVED",
+      "band": "2D",
+      "folded_grid_area": "117957564851533/400000000000",
+      "folded_grid_area_range": [
+        "377453056287584407/2000000000000000",
+        "419362421236318819/1000000000000000"
+      ],
+      "k": "1",
+      "legacy_exact_match": true,
+      "physical_reversibility": "NOT_ESTABLISHED_BY_THIS_READOUT",
+      "record_id": "archive-spot2-2D",
+      "return_gap": "14325905783239/2500000000000",
+      "return_gap_range": [
+        "11086798784300903/2000000000000000",
+        "11834650468881497/2000000000000000"
+      ],
+      "return_status": "NONCLOSURE_WITHIN_BOX",
+      "signed_area": "3141302020117/80000000000",
+      "signed_area_range": [
+        "-85202233856023819/1000000000000000",
+        "163734784358948819/1000000000000000"
+      ],
+      "spot": 2,
+      "temperatures_K": [
+        "300",
+        "350",
+        "400",
+        "450",
+        "500"
+      ],
+      "turnaround_gap": "9528414343103/10000000000000",
+      "turnaround_gap_range": [
+        "-3921499382235213/10000000000000000",
+        "22978328068441213/10000000000000000"
+      ],
+      "units": {
+        "area": "cm^-1*K",
+        "gap": "cm^-1",
+        "temperature": "K"
+      }
+    },
+    {
+      "area_status": "SIGNED_AREA_UNRESOLVED",
+      "band": "2D",
+      "folded_grid_area": "117957564851533/400000000000",
+      "folded_grid_area_range": [
+        "1918219083027943/16000000000000",
+        "183447291533252819/200000000000000"
+      ],
+      "k": "5",
+      "legacy_exact_match": true,
+      "physical_reversibility": "NOT_ESTABLISHED_BY_THIS_READOUT",
+      "record_id": "archive-spot2-2D",
+      "return_gap": "14325905783239/2500000000000",
+      "return_gap_range": [
+        "1918219083027943/400000000000000",
+        "2666070767608537/400000000000000"
+      ],
+      "return_status": "NONCLOSURE_WITHIN_BOX",
+      "signed_area": "3141302020117/80000000000",
+      "signed_area_range": [
+        "-116615254057193819/200000000000000",
+        "132321764157778819/200000000000000"
+      ],
+      "spot": 2,
+      "temperatures_K": [
+        "300",
+        "350",
+        "400",
+        "450",
+        "500"
+      ],
+      "turnaround_gap": "9528414343103/10000000000000",
+      "turnaround_gap_range": [
+        "-11544230856717613/2000000000000000",
+        "15355596593958813/2000000000000000"
+      ],
+      "units": {
+        "area": "cm^-1*K",
+        "gap": "cm^-1",
+        "temperature": "K"
+      }
+    }
+  ],
+  "schema": "raman-sdk-experiment/1",
+  "sdk_checkout_reference": "2b09fb4cf5a0817c79df886dc9b92303f122d8f8",
+  "sdk_engine_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+  "sdk_version": "1.0.0rc1",
+  "source_sha256": "278adbe87a3a1c736ac44349146191c17ab5b514370111c55ecfc4ece7b7ed4b",
+  "thermo_base_reference": "b3b105457910b9e682b99f755f7e5e7dc4ec3f16",
+  "uncertainty_scope": "conditional deterministic rectangular error multipliers, not confidence regions"
+}

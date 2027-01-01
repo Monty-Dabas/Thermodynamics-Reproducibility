@@ -1,0 +1,19 @@
+{
+  "schema": "raman-paired-cycle/1",
+  "record_id": "SYNTHETIC-EXAMPLE-NOT-LAB-DATA",
+  "temperature_unit": "K",
+  "response_unit": "cm^-1",
+  "temperatures_K": [300, 350, 425, 500],
+  "heating": [
+    {"center": "1590.00", "error": "0.05"},
+    {"center": "1588.00", "error": "0.05"},
+    {"center": "1585.00", "error": "0.05"},
+    {"center": "1583.00", "error": "0.05"}
+  ],
+  "cooling": [
+    {"center": "1590.00", "error": "0.05"},
+    {"center": "1589.00", "error": "0.05"},
+    {"center": "1586.00", "error": "0.05"},
+    {"center": "1583.00", "error": "0.05"}
+  ]
+}
